@@ -1,0 +1,2 @@
+import type {ReactNode} from 'react';
+export default function LegalLayout({title,children}:{title:string;children:ReactNode}){return <main style={{maxWidth:760,margin:'40px auto',padding:'24px',fontFamily:'system-ui,sans-serif',lineHeight:1.75,color:'#253c2c'}}><a href="/">Form ↗</a><h1>{title}</h1><p>Form Personal Fitness · Effective October 25, 2026</p>{children}<hr/><p><a href="/privacy">Privacy policy</a> · <a href="/terms">Terms of service</a> · <a href="mailto:owner@example.com">Contact the app owner</a></p></main>}

@@ -1,0 +1,1 @@
+{"name":"form-fitness","private":true,"type":"module","engines":{"node":">=22.16"},"scripts":{"setup":"node scripts/setup-local.mjs","start":"node work/form-local/unified-server.mjs","test":"node --test work/form-local/tests/*.test.mjs"}}

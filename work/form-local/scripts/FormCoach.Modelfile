@@ -1,0 +1,9 @@
+FROM qwen3:4b
+PARAMETER num_ctx 2048
+TEMPLATE """{{ range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+<think>
+</think>
+
+"""
